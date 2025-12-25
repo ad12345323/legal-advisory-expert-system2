@@ -1,0 +1,1488 @@
+{
+  "rules": [
+    {
+      "rule_id": "contract_001",
+      "name": "Basic Contract Formation",
+      "domain": "contract",
+      "conditions": [
+        "There is an offer",
+        "There is acceptance",
+        "There is consideration",
+        "Parties have legal capacity"
+      ],
+      "conclusion": "A valid contract exists between the parties",
+      "confidence": 0.9,
+      "source": "Restatement (Second) of Contracts § 17",
+      "priority": 1
+    },
+    {
+      "rule_id": "contract_002",
+      "name": "Material Breach",
+      "domain": "contract",
+      "conditions": [
+        "A valid contract exists",
+        "One party fails to perform substantially",
+        "The failure defeats the purpose of the contract"
+      ],
+      "conclusion": "The non-breaching party may terminate the contract and seek damages",
+      "confidence": 0.85,
+      "source": "Restatement (Second) of Contracts § 241",
+      "priority": 2
+    },
+    {
+      "rule_id": "tort_001",
+      "name": "Negligence Elements",
+      "domain": "tort",
+      "conditions": [
+        "Defendant owed a duty of care",
+        "Defendant breached that duty",
+        "Breach caused plaintiff's injury",
+        "Plaintiff suffered damages"
+      ],
+      "conclusion": "Defendant is liable for negligence",
+      "confidence": 0.9,
+      "source": "Prosser and Keeton on Torts § 30",
+      "priority": 1
+    },
+    {
+      "rule_id": "tort_002",
+      "name": "Reasonable Person Standard",
+      "domain": "tort",
+      "conditions": [
+        "Defendant's conduct is evaluated",
+        "A duty of care exists"
+      ],
+      "conclusion": "Defendant must exercise the care of a reasonable person under similar circumstances",
+      "confidence": 0.8,
+      "source": "Restatement (Second) of Torts § 283",
+      "priority": 2
+    },
+    {
+      "rule_id": "criminal_001",
+      "name": "Criminal Liability Elements",
+      "domain": "criminal",
+      "conditions": [
+        "Defendant committed actus reus",
+        "Defendant had mens rea",
+        "No valid defenses apply"
+      ],
+      "conclusion": "Defendant is criminally liable",
+      "confidence": 0.95,
+      "source": "Model Penal Code § 2.01",
+      "priority": 1
+    },
+    {
+      "rule_id": "employment_001",
+      "name": "At-Will Employment",
+      "domain": "employment",
+      "conditions": [
+        "No employment contract exists",
+        "No collective bargaining agreement",
+        "No statutory protection applies"
+      ],
+      "conclusion": "Employment may be terminated by either party at any time for any reason",
+      "confidence": 0.8,
+      "source": "Common Law Doctrine",
+      "priority": 2
+    },
+    {
+      "rule_id": "property_001",
+      "name": "Fee Simple Ownership",
+      "domain": "property",
+      "conditions": [
+        "Valid transfer of title occurred",
+        "Grantee received deed",
+        "No superior claims exist"
+      ],
+      "conclusion": "Grantee owns the property in fee simple absolute",
+      "confidence": 0.85,
+      "source": "Property Law Principles",
+      "priority": 1
+    },
+    {
+      "rule_id": "family_001",
+      "name": "Best Interest of Child Standard",
+      "domain": "family",
+      "conditions": [
+        "Child custody dispute exists",
+        "Court must determine custody"
+      ],
+      "conclusion": "Custody should be awarded based on the best interests of the child",
+      "confidence": 0.9,
+      "source": "Uniform Marriage and Divorce Act",
+      "priority": 1
+    },
+    {
+      "rule_id": "contract_003",
+      "name": "Statute of Frauds",
+      "domain": "contract",
+      "conditions": [
+        "Contract involves sale of land or goods over $500",
+        "Contract cannot be performed within one year",
+        "No written agreement exists"
+      ],
+      "conclusion": "The contract is unenforceable under the Statute of Frauds",
+      "confidence": 0.88,
+      "source": "UCC § 2-201, Restatement (Second) of Contracts § 110",
+      "priority": 1
+    },
+    {
+      "rule_id": "contract_004",
+      "name": "Specific Performance",
+      "domain": "contract",
+      "conditions": [
+        "Valid contract exists",
+        "Monetary damages are inadequate",
+        "Subject matter is unique",
+        "Contract terms are clear and definite"
+      ],
+      "conclusion": "Court may order specific performance requiring the breaching party to fulfill contractual obligations",
+      "confidence": 0.82,
+      "source": "Restatement (Second) of Contracts § 359",
+      "priority": 2
+    },
+    {
+      "rule_id": "contract_005",
+      "name": "Unconscionability",
+      "domain": "contract",
+      "conditions": [
+        "Contract terms are oppressive or one-sided",
+        "Weaker party had no meaningful choice",
+        "Terms are hidden or incomprehensible"
+      ],
+      "conclusion": "Contract or clause may be deemed unconscionable and unenforceable",
+      "confidence": 0.75,
+      "source": "UCC § 2-302",
+      "priority": 2
+    },
+    {
+      "rule_id": "tort_003",
+      "name": "Strict Liability for Defective Products",
+      "domain": "tort",
+      "conditions": [
+        "Defendant sold a product in defective condition",
+        "Product was unreasonably dangerous",
+        "Product caused injury to plaintiff",
+        "Product was being used as intended"
+      ],
+      "conclusion": "Seller is strictly liable regardless of fault or negligence",
+      "confidence": 0.87,
+      "source": "Restatement (Third) of Torts: Products Liability § 1",
+      "priority": 1
+    },
+    {
+      "rule_id": "tort_004",
+      "name": "Comparative Negligence",
+      "domain": "tort",
+      "conditions": [
+        "Plaintiff was partially at fault",
+        "Defendant was also at fault",
+        "Plaintiff's negligence contributed to injury"
+      ],
+      "conclusion": "Damages are reduced by plaintiff's percentage of fault",
+      "confidence": 0.85,
+      "source": "Comparative Negligence Doctrine",
+      "priority": 2
+    },
+    {
+      "rule_id": "tort_005",
+      "name": "Intentional Infliction of Emotional Distress",
+      "domain": "tort",
+      "conditions": [
+        "Defendant's conduct was extreme and outrageous",
+        "Defendant acted intentionally or recklessly",
+        "Conduct caused severe emotional distress",
+        "Distress was actually suffered by plaintiff"
+      ],
+      "conclusion": "Defendant is liable for intentional infliction of emotional distress",
+      "confidence": 0.80,
+      "source": "Restatement (Second) of Torts § 46",
+      "priority": 2
+    },
+    {
+      "rule_id": "criminal_002",
+      "name": "Self-Defense",
+      "domain": "criminal",
+      "conditions": [
+        "Defendant reasonably believed force was necessary",
+        "Defendant faced imminent threat of harm",
+        "Force used was proportional to threat",
+        "Defendant did not provoke the encounter"
+      ],
+      "conclusion": "Defendant has valid self-defense claim",
+      "confidence": 0.85,
+      "source": "Model Penal Code § 3.04",
+      "priority": 1
+    },
+    {
+      "rule_id": "criminal_003",
+      "name": "Fourth Amendment Search Warrant Requirement",
+      "domain": "criminal",
+      "conditions": [
+        "Police conducted a search",
+        "No warrant was obtained",
+        "No exception to warrant requirement applies"
+      ],
+      "conclusion": "Search is unreasonable and evidence may be excluded",
+      "confidence": 0.90,
+      "source": "Fourth Amendment, Exclusionary Rule",
+      "priority": 1
+    },
+    {
+      "rule_id": "criminal_004",
+      "name": "Beyond Reasonable Doubt Standard",
+      "domain": "criminal",
+      "conditions": [
+        "Criminal prosecution",
+        "State bears burden of proof",
+        "All elements must be proven"
+      ],
+      "conclusion": "Conviction requires proof beyond a reasonable doubt",
+      "confidence": 0.95,
+      "source": "Constitutional Due Process",
+      "priority": 1
+    },
+    {
+      "rule_id": "employment_002",
+      "name": "Title VII Discrimination",
+      "domain": "employment",
+      "conditions": [
+        "Employer has 15 or more employees",
+        "Adverse employment action occurred",
+        "Action was based on protected characteristic",
+        "Complainant filed EEOC charge within time limit"
+      ],
+      "conclusion": "Employee has valid Title VII discrimination claim",
+      "confidence": 0.83,
+      "source": "Title VII of Civil Rights Act of 1964",
+      "priority": 1
+    },
+    {
+      "rule_id": "employment_003",
+      "name": "Whistleblower Protection",
+      "domain": "employment",
+      "conditions": [
+        "Employee reported illegal activity or safety violation",
+        "Employer took adverse action",
+        "Adverse action occurred after protected activity",
+        "Temporal connection exists between report and action"
+      ],
+      "conclusion": "Employee may have retaliation claim under whistleblower protection laws",
+      "confidence": 0.82,
+      "source": "OSHA Whistleblower Protection, Sarbanes-Oxley Act",
+      "priority": 1
+    },
+    {
+      "rule_id": "employment_004",
+      "name": "FMLA Leave Entitlement",
+      "domain": "employment",
+      "conditions": [
+        "Employer has 50 or more employees",
+        "Employee worked 1,250 hours in past year",
+        "Serious health condition or family care need exists",
+        "Employee provided proper notice"
+      ],
+      "conclusion": "Employee is entitled to up to 12 weeks unpaid leave",
+      "confidence": 0.88,
+      "source": "Family and Medical Leave Act (FMLA)",
+      "priority": 1
+    },
+    {
+      "rule_id": "property_002",
+      "name": "Adverse Possession",
+      "domain": "property",
+      "conditions": [
+        "Possession was actual and exclusive",
+        "Possession was open and notorious",
+        "Possession was hostile to owner's interest",
+        "Possession continued for statutory period",
+        "Possession was continuous"
+      ],
+      "conclusion": "Possessor may acquire title through adverse possession",
+      "confidence": 0.78,
+      "source": "Common Law Adverse Possession",
+      "priority": 2
+    },
+    {
+      "rule_id": "property_003",
+      "name": "Landlord Duty to Maintain Habitability",
+      "domain": "property",
+      "conditions": [
+        "Residential lease exists",
+        "Property has serious defects affecting habitability",
+        "Tenant notified landlord of defects",
+        "Landlord failed to make repairs within reasonable time"
+      ],
+      "conclusion": "Tenant may withhold rent, repair and deduct, or terminate lease",
+      "confidence": 0.85,
+      "source": "Implied Warranty of Habitability",
+      "priority": 1
+    },
+    {
+      "rule_id": "property_004",
+      "name": "Retaliatory Eviction Prohibition",
+      "domain": "property",
+      "conditions": [
+        "Tenant exercised legal right",
+        "Landlord took adverse action within specified period",
+        "Temporal connection between protected activity and eviction",
+        "No legitimate business reason exists"
+      ],
+      "conclusion": "Eviction is retaliatory and prohibited by law",
+      "confidence": 0.87,
+      "source": "State Landlord-Tenant Laws",
+      "priority": 1
+    },
+    {
+      "rule_id": "family_002",
+      "name": "Child Support Obligation",
+      "domain": "family",
+      "conditions": [
+        "Parent-child relationship exists",
+        "Child is under age 18 or meets dependency criteria",
+        "Custodial arrangement determined"
+      ],
+      "conclusion": "Non-custodial parent must pay child support according to state guidelines",
+      "confidence": 0.92,
+      "source": "State Child Support Guidelines",
+      "priority": 1
+    },
+    {
+      "rule_id": "family_003",
+      "name": "Domestic Violence Protective Order",
+      "domain": "family",
+      "conditions": [
+        "Domestic relationship exists between parties",
+        "Abuse or threat of abuse occurred",
+        "Petitioner demonstrates fear of imminent harm",
+        "Petitioner filed for protective order"
+      ],
+      "conclusion": "Court may issue protective order restricting abuser's contact",
+      "confidence": 0.88,
+      "source": "Domestic Violence Protection Acts",
+      "priority": 1
+    },
+    {
+      "rule_id": "family_004",
+      "name": "Marital Property Division",
+      "domain": "family",
+      "conditions": [
+        "Marriage is being dissolved",
+        "Property was acquired during marriage",
+        "Property is not separate property",
+        "Court must make equitable distribution"
+      ],
+      "conclusion": "Marital property should be divided equitably between spouses",
+      "confidence": 0.83,
+      "source": "Equitable Distribution Laws",
+      "priority": 1
+    },
+    {
+      "rule_id": "contract_006",
+      "name": "Fraudulent Misrepresentation",
+      "domain": "contract",
+      "conditions": [
+        "False statement of material fact was made",
+        "Speaker knew statement was false",
+        "Statement was intended to induce reliance",
+        "Plaintiff reasonably relied on statement",
+        "Plaintiff suffered damages"
+      ],
+      "conclusion": "Contract may be rescinded and damages recovered for fraud",
+      "confidence": 0.86,
+      "source": "Restatement (Second) of Contracts § 164",
+      "priority": 1
+    },
+    {
+      "rule_id": "contract_007",
+      "name": "Mutual Mistake",
+      "domain": "contract",
+      "conditions": [
+        "Both parties had mistaken belief about basic assumption",
+        "Mistake materially affects agreed exchange",
+        "Party seeking relief did not bear risk of mistake"
+      ],
+      "conclusion": "Contract may be voidable by adversely affected party",
+      "confidence": 0.79,
+      "source": "Restatement (Second) of Contracts § 152",
+      "priority": 2
+    },
+    {
+      "rule_id": "contract_008",
+      "name": "Impossibility of Performance",
+      "domain": "contract",
+      "conditions": [
+        "Performance has become objectively impossible",
+        "Impossibility arose after contract formation",
+        "Party seeking excuse was not at fault",
+        "Risk of impossibility was not allocated to that party"
+      ],
+      "conclusion": "Duty to perform is discharged due to impossibility",
+      "confidence": 0.81,
+      "source": "Restatement (Second) of Contracts § 261",
+      "priority": 2
+    },
+    {
+      "rule_id": "contract_009",
+      "name": "Promissory Estoppel",
+      "domain": "contract",
+      "conditions": [
+        "Promisor made clear and definite promise",
+        "Promisor should reasonably expect reliance",
+        "Promisee actually relied on promise",
+        "Injustice can only be avoided by enforcing promise"
+      ],
+      "conclusion": "Promise is binding even without consideration",
+      "confidence": 0.82,
+      "source": "Restatement (Second) of Contracts § 90",
+      "priority": 2
+    },
+    {
+      "rule_id": "contract_010",
+      "name": "Parol Evidence Rule",
+      "domain": "contract",
+      "conditions": [
+        "Written contract exists",
+        "Contract appears to be complete integration",
+        "Party seeks to introduce prior or contemporaneous statements"
+      ],
+      "conclusion": "Evidence of prior agreements cannot contradict written contract",
+      "confidence": 0.84,
+      "source": "Restatement (Second) of Contracts § 213",
+      "priority": 2
+    },
+    {
+      "rule_id": "tort_006",
+      "name": "Trespass to Land",
+      "domain": "tort",
+      "conditions": [
+        "Defendant intentionally entered plaintiff's land",
+        "Entry was unauthorized",
+        "Land was in plaintiff's possession"
+      ],
+      "conclusion": "Defendant is liable for trespass even without damages",
+      "confidence": 0.87,
+      "source": "Restatement (Second) of Torts § 158",
+      "priority": 2
+    },
+    {
+      "rule_id": "tort_007",
+      "name": "Defamation Per Se",
+      "domain": "tort",
+      "conditions": [
+        "False statement was published to third party",
+        "Statement imputes crime, loathsome disease, professional incompetence, or unchastity",
+        "Statement was understood as defamatory"
+      ],
+      "conclusion": "Plaintiff entitled to presumed damages without proving actual harm",
+      "confidence": 0.80,
+      "source": "Restatement (Second) of Torts § 569",
+      "priority": 2
+    },
+    {
+      "rule_id": "tort_008",
+      "name": "False Imprisonment",
+      "domain": "tort",
+      "conditions": [
+        "Defendant intentionally confined plaintiff",
+        "Plaintiff was aware of confinement or harmed by it",
+        "Confinement was not consented to",
+        "No legal authority for confinement existed"
+      ],
+      "conclusion": "Defendant is liable for false imprisonment",
+      "confidence": 0.85,
+      "source": "Restatement (Second) of Torts § 35",
+      "priority": 2
+    },
+    {
+      "rule_id": "tort_009",
+      "name": "Negligent Misrepresentation",
+      "domain": "tort",
+      "conditions": [
+        "Defendant supplied false information",
+        "Defendant failed to exercise reasonable care",
+        "Information was for guidance in business transaction",
+        "Plaintiff justifiably relied and suffered loss"
+      ],
+      "conclusion": "Defendant liable for pecuniary loss caused by negligent misrepresentation",
+      "confidence": 0.77,
+      "source": "Restatement (Second) of Torts § 552",
+      "priority": 2
+    },
+    {
+      "rule_id": "tort_010",
+      "name": "Assumption of Risk",
+      "domain": "tort",
+      "conditions": [
+        "Plaintiff knew of specific risk",
+        "Plaintiff voluntarily encountered risk",
+        "Risk was inherent in activity"
+      ],
+      "conclusion": "Defendant not liable if plaintiff assumed risk",
+      "confidence": 0.78,
+      "source": "Restatement (Second) of Torts § 496A",
+      "priority": 2
+    },
+    {
+      "rule_id": "criminal_005",
+      "name": "Conspiracy",
+      "domain": "criminal",
+      "conditions": [
+        "Two or more persons agreed to commit crime",
+        "At least one overt act was taken in furtherance",
+        "Defendant intended to agree and achieve criminal objective"
+      ],
+      "conclusion": "All conspirators are liable for conspiracy and foreseeable crimes",
+      "confidence": 0.84,
+      "source": "Model Penal Code § 5.03",
+      "priority": 1
+    },
+    {
+      "rule_id": "criminal_006",
+      "name": "Insanity Defense",
+      "domain": "criminal",
+      "conditions": [
+        "Defendant had mental disease or defect",
+        "Could not appreciate wrongfulness of conduct or conform conduct to law",
+        "Mental condition existed at time of crime"
+      ],
+      "conclusion": "Defendant may be found not guilty by reason of insanity",
+      "confidence": 0.76,
+      "source": "Model Penal Code § 4.01, M'Naghten Rule",
+      "priority": 2
+    },
+    {
+      "rule_id": "criminal_007",
+      "name": "Felony Murder Rule",
+      "domain": "criminal",
+      "conditions": [
+        "Death occurred during commission of felony",
+        "Defendant was committing inherently dangerous felony",
+        "Death was foreseeable consequence of felony"
+      ],
+      "conclusion": "Defendant liable for murder even without intent to kill",
+      "confidence": 0.83,
+      "source": "Common Law Felony Murder",
+      "priority": 1
+    },
+    {
+      "rule_id": "criminal_008",
+      "name": "Entrapment Defense",
+      "domain": "criminal",
+      "conditions": [
+        "Government induced defendant to commit crime",
+        "Defendant was not predisposed to commit crime",
+        "Inducement went beyond providing opportunity"
+      ],
+      "conclusion": "Defendant has valid entrapment defense",
+      "confidence": 0.79,
+      "source": "Sherman v. United States, Model Penal Code § 2.13",
+      "priority": 2
+    },
+    {
+      "rule_id": "criminal_009",
+      "name": "Accomplice Liability",
+      "domain": "criminal",
+      "conditions": [
+        "Principal committed crime",
+        "Defendant aided, abetted, or encouraged principal",
+        "Defendant intended to facilitate crime",
+        "Defendant acted with requisite mental state"
+      ],
+      "conclusion": "Accomplice is liable for crimes of principal",
+      "confidence": 0.86,
+      "source": "Model Penal Code § 2.06",
+      "priority": 1
+    },
+    {
+      "rule_id": "employment_005",
+      "name": "Reasonable Accommodation for Disability",
+      "domain": "employment",
+      "conditions": [
+        "Employee has disability under ADA",
+        "Employee can perform essential job functions with accommodation",
+        "Accommodation does not create undue hardship",
+        "Employee requested accommodation"
+      ],
+      "conclusion": "Employer must provide reasonable accommodation",
+      "confidence": 0.85,
+      "source": "Americans with Disabilities Act (ADA)",
+      "priority": 1
+    },
+    {
+      "rule_id": "employment_006",
+      "name": "Constructive Discharge",
+      "domain": "employment",
+      "conditions": [
+        "Working conditions were intolerable",
+        "Reasonable person would feel compelled to resign",
+        "Employer created or knowingly permitted conditions",
+        "Employee resigned due to conditions"
+      ],
+      "conclusion": "Resignation treated as involuntary termination for legal purposes",
+      "confidence": 0.78,
+      "source": "Employment Law Doctrine",
+      "priority": 2
+    },
+    {
+      "rule_id": "employment_007",
+      "name": "Unemployment Compensation Eligibility",
+      "domain": "employment",
+      "conditions": [
+        "Employee was terminated or laid off",
+        "Termination was not for misconduct",
+        "Employee meets wage and work requirements",
+        "Employee is able and available for work"
+      ],
+      "conclusion": "Employee is entitled to unemployment benefits",
+      "confidence": 0.82,
+      "source": "State Unemployment Compensation Laws",
+      "priority": 2
+    },
+    {
+      "rule_id": "employment_008",
+      "name": "Worker Classification - Independent Contractor",
+      "domain": "employment",
+      "conditions": [
+        "Worker controls means and manner of work",
+        "Worker provides own tools and equipment",
+        "Worker has business for multiple clients",
+        "Relationship lacks permanency"
+      ],
+      "conclusion": "Worker is independent contractor, not employee",
+      "confidence": 0.74,
+      "source": "IRS 20-Factor Test, Economic Realities Test",
+      "priority": 2
+    },
+    {
+      "rule_id": "employment_009",
+      "name": "Overtime Pay Requirement",
+      "domain": "employment",
+      "conditions": [
+        "Employee is non-exempt under FLSA",
+        "Employee worked over 40 hours in workweek",
+        "Employer is covered by FLSA",
+        "No exemption applies"
+      ],
+      "conclusion": "Employee must be paid time-and-a-half for overtime hours",
+      "confidence": 0.89,
+      "source": "Fair Labor Standards Act (FLSA)",
+      "priority": 1
+    },
+    {
+      "rule_id": "property_005",
+      "name": "Covenant Running with the Land",
+      "domain": "property",
+      "conditions": [
+        "Original parties intended covenant to run",
+        "Covenant touches and concerns the land",
+        "Horizontal and vertical privity exist",
+        "Subsequent owner had notice of covenant"
+      ],
+      "conclusion": "Covenant binds subsequent owners and is enforceable",
+      "confidence": 0.75,
+      "source": "Real Property Law",
+      "priority": 2
+    },
+    {
+      "rule_id": "property_006",
+      "name": "Easement by Necessity",
+      "domain": "property",
+      "conditions": [
+        "Dominant and servient estates were once unified",
+        "Easement is strictly necessary for use of property",
+        "Necessity existed at time of severance",
+        "No alternative access exists"
+      ],
+      "conclusion": "Easement is implied by necessity across servient estate",
+      "confidence": 0.81,
+      "source": "Property Law Doctrine",
+      "priority": 2
+    },
+    {
+      "rule_id": "property_007",
+      "name": "Security Deposit Return",
+      "domain": "property",
+      "conditions": [
+        "Tenant paid security deposit",
+        "Lease has terminated",
+        "Tenant provided forwarding address",
+        "Statutory time period has elapsed"
+      ],
+      "conclusion": "Landlord must return deposit or provide itemized deductions",
+      "confidence": 0.88,
+      "source": "State Landlord-Tenant Security Deposit Laws",
+      "priority": 1
+    },
+    {
+      "rule_id": "property_008",
+      "name": "Quiet Enjoyment Breach",
+      "domain": "property",
+      "conditions": [
+        "Lease includes covenant of quiet enjoyment",
+        "Landlord's actions substantially interfered with use",
+        "Interference was persistent and serious",
+        "Tenant's use and enjoyment was materially affected"
+      ],
+      "conclusion": "Tenant may terminate lease or seek damages for breach",
+      "confidence": 0.83,
+      "source": "Implied Covenant of Quiet Enjoyment",
+      "priority": 2
+    },
+    {
+      "rule_id": "property_009",
+      "name": "Foreclosure Right of Redemption",
+      "domain": "property",
+      "conditions": [
+        "Mortgage is in default",
+        "Foreclosure proceedings have begun",
+        "Statutory redemption period has not expired",
+        "Borrower tenders full amount owed"
+      ],
+      "conclusion": "Borrower may redeem property and prevent foreclosure sale",
+      "confidence": 0.84,
+      "source": "State Foreclosure and Redemption Laws",
+      "priority": 2
+    },
+    {
+      "rule_id": "family_005",
+      "name": "Termination of Parental Rights",
+      "domain": "family",
+      "conditions": [
+        "Parent has abandoned or neglected child",
+        "Parent is unfit or unable to care for child",
+        "Termination is in child's best interest",
+        "Clear and convincing evidence standard met"
+      ],
+      "conclusion": "Court may terminate parental rights permanently",
+      "confidence": 0.88,
+      "source": "State Family Codes",
+      "priority": 1
+    },
+    {
+      "rule_id": "family_006",
+      "name": "Spousal Support (Alimony)",
+      "domain": "family",
+      "conditions": [
+        "Marriage is being dissolved",
+        "One spouse has financial need",
+        "Other spouse has ability to pay",
+        "Court considers statutory factors"
+      ],
+      "conclusion": "Court may order spousal support based on circumstances",
+      "confidence": 0.80,
+      "source": "State Divorce and Support Laws",
+      "priority": 2
+    },
+    {
+      "rule_id": "family_007",
+      "name": "Prenuptial Agreement Enforceability",
+      "domain": "family",
+      "conditions": [
+        "Agreement was in writing and signed",
+        "Both parties made full financial disclosure",
+        "Agreement was entered into voluntarily",
+        "Terms are not unconscionable"
+      ],
+      "conclusion": "Prenuptial agreement is valid and enforceable",
+      "confidence": 0.83,
+      "source": "Uniform Premarital Agreement Act",
+      "priority": 2
+    },
+    {
+      "rule_id": "family_008",
+      "name": "Grandparent Visitation Rights",
+      "domain": "family",
+      "conditions": [
+        "Parent-child relationship has been disrupted",
+        "Grandparent had significant relationship with child",
+        "Visitation serves child's best interest",
+        "Does not interfere with parental rights"
+      ],
+      "conclusion": "Court may grant reasonable grandparent visitation",
+      "confidence": 0.72,
+      "source": "State Grandparent Visitation Statutes",
+      "priority": 2
+    },
+    {
+      "rule_id": "family_009",
+      "name": "Child Support Modification",
+      "domain": "family",
+      "conditions": [
+        "Existing child support order is in effect",
+        "Substantial change in circumstances has occurred",
+        "Change is continuing rather than temporary",
+        "Modification is in child's best interest"
+      ],
+      "conclusion": "Court may modify child support order prospectively",
+      "confidence": 0.85,
+      "source": "State Child Support Modification Laws",
+      "priority": 2
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "fact_001",
+      "statement": "Contracts require mutual assent between parties",
+      "category": "legal_principle",
+      "domain": "contract",
+      "confidence": 0.95,
+      "source": "Contract Law Textbook"
+    },
+    {
+      "fact_id": "fact_002", 
+      "statement": "Minors generally lack capacity to enter binding contracts",
+      "category": "legal_principle",
+      "domain": "contract",
+      "confidence": 0.9,
+      "source": "Restatement (Second) of Contracts § 14"
+    },
+    {
+      "fact_id": "fact_003",
+      "statement": "Negligence requires proof of duty, breach, causation, and damages",
+      "category": "legal_principle",
+      "domain": "tort",
+      "confidence": 0.95,
+      "source": "Tort Law Principles"
+    },
+    {
+      "fact_id": "fact_004",
+      "statement": "Criminal intent (mens rea) is required for most crimes",
+      "category": "legal_principle", 
+      "domain": "criminal",
+      "confidence": 0.9,
+      "source": "Criminal Law Fundamentals"
+    },
+    {
+      "fact_id": "fact_005",
+      "statement": "Contracts for the sale of goods over $500 must be in writing under the Statute of Frauds",
+      "category": "legal_principle",
+      "domain": "contract",
+      "confidence": 0.92,
+      "source": "UCC § 2-201"
+    },
+    {
+      "fact_id": "fact_006",
+      "statement": "Employers cannot retaliate against employees for reporting safety violations",
+      "category": "legal_principle",
+      "domain": "employment",
+      "confidence": 0.88,
+      "source": "OSHA Whistleblower Protection"
+    },
+    {
+      "fact_id": "fact_007",
+      "statement": "Landlords must maintain residential property in habitable condition",
+      "category": "legal_principle",
+      "domain": "property",
+      "confidence": 0.90,
+      "source": "Implied Warranty of Habitability"
+    },
+    {
+      "fact_id": "fact_008",
+      "statement": "Child custody decisions are based on the best interests of the child standard",
+      "category": "legal_principle",
+      "domain": "family",
+      "confidence": 0.93,
+      "source": "Uniform Marriage and Divorce Act"
+    },
+    {
+      "fact_id": "fact_009",
+      "statement": "Products liability allows recovery without proving negligence if product was defective",
+      "category": "legal_principle",
+      "domain": "tort",
+      "confidence": 0.87,
+      "source": "Restatement (Third) of Torts: Products Liability"
+    },
+    {
+      "fact_id": "fact_010",
+      "statement": "Miranda warnings are required before custodial interrogation",
+      "category": "legal_principle",
+      "domain": "criminal",
+      "confidence": 0.95,
+      "source": "Miranda v. Arizona (1966)"
+    },
+    {
+      "fact_id": "fact_011",
+      "statement": "Consequential damages must be foreseeable at time of contract formation",
+      "category": "legal_principle",
+      "domain": "contract",
+      "confidence": 0.85,
+      "source": "Hadley v. Baxendale (1854)"
+    },
+    {
+      "fact_id": "fact_012",
+      "statement": "Employment discrimination based on race, sex, religion, or national origin is prohibited",
+      "category": "legal_principle",
+      "domain": "employment",
+      "confidence": 0.94,
+      "source": "Title VII of Civil Rights Act"
+    },
+    {
+      "fact_id": "fact_013",
+      "statement": "Adverse possession requires open, notorious, hostile, and continuous possession",
+      "category": "legal_principle",
+      "domain": "property",
+      "confidence": 0.83,
+      "source": "Common Law Property"
+    },
+    {
+      "fact_id": "fact_014",
+      "statement": "Both parents have duty to financially support their children",
+      "category": "legal_principle",
+      "domain": "family",
+      "confidence": 0.92,
+      "source": "State Child Support Laws"
+    },
+    {
+      "fact_id": "fact_015",
+      "statement": "Proximate cause requires injury to be reasonably foreseeable result of defendant's conduct",
+      "category": "legal_principle",
+      "domain": "tort",
+      "confidence": 0.88,
+      "source": "Palsgraf v. Long Island Railroad"
+    },
+    {
+      "fact_id": "fact_016",
+      "statement": "Criminal defendants have right to confront witnesses under Sixth Amendment",
+      "category": "legal_principle",
+      "domain": "criminal",
+      "confidence": 0.93,
+      "source": "Sixth Amendment, Confrontation Clause"
+    },
+    {
+      "fact_id": "fact_017",
+      "statement": "Unconscionable contracts or clauses may be deemed unenforceable",
+      "category": "legal_principle",
+      "domain": "contract",
+      "confidence": 0.81,
+      "source": "UCC § 2-302"
+    },
+    {
+      "fact_id": "fact_018",
+      "statement": "FMLA provides eligible employees with up to 12 weeks unpaid leave for family medical reasons",
+      "category": "legal_principle",
+      "domain": "employment",
+      "confidence": 0.91,
+      "source": "Family and Medical Leave Act"
+    },
+    {
+      "fact_id": "fact_019",
+      "statement": "Retaliatory eviction for reporting code violations is prohibited",
+      "category": "legal_principle",
+      "domain": "property",
+      "confidence": 0.89,
+      "source": "State Landlord-Tenant Statutes"
+    },
+    {
+      "fact_id": "fact_020",
+      "statement": "Marital property acquired during marriage is subject to equitable distribution upon divorce",
+      "category": "legal_principle",
+      "domain": "family",
+      "confidence": 0.86,
+      "source": "Equitable Distribution Laws"
+    },
+    {
+      "fact_id": "fact_021",
+      "statement": "Self-defense requires reasonable belief of imminent threat and proportional response",
+      "category": "legal_principle",
+      "domain": "criminal",
+      "confidence": 0.87,
+      "source": "Model Penal Code § 3.04"
+    },
+    {
+      "fact_id": "fact_022",
+      "statement": "Specific performance is available when monetary damages are inadequate remedy",
+      "category": "legal_principle",
+      "domain": "contract",
+      "confidence": 0.84,
+      "source": "Restatement (Second) of Contracts § 359"
+    },
+    {
+      "fact_id": "fact_023",
+      "statement": "Comparative negligence reduces damages by plaintiff's percentage of fault",
+      "category": "legal_principle",
+      "domain": "tort",
+      "confidence": 0.86,
+      "source": "Comparative Negligence Doctrine"
+    },
+    {
+      "fact_id": "fact_024",
+      "statement": "Warrantless searches are presumptively unreasonable under Fourth Amendment",
+      "category": "legal_principle",
+      "domain": "criminal",
+      "confidence": 0.91,
+      "source": "Fourth Amendment"
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "case_001",
+      "title": "Hadley v. Baxendale",
+      "court": "Court of Exchequer",
+      "year": 1854,
+      "domain": "contract",
+      "facts": [
+        "Plaintiff's mill shaft broke",
+        "Defendant carrier delayed delivery of replacement shaft", 
+        "Mill remained closed during delay causing lost profits"
+      ],
+      "legal_issues": [
+        "Consequential damages",
+        "Foreseeability of damages",
+        "Contract remedies"
+      ],
+      "holding": "Damages for breach of contract are limited to those reasonably foreseeable at contract formation",
+      "reasoning": "Contracting parties should only be liable for damages they could reasonably foresee when entering the contract",
+      "citation": "156 Eng. Rep. 145 (Ex. 1854)",
+      "keywords": [
+        "contract", "damages", "foreseeability", "consequential", "breach"
+      ]
+    },
+    {
+      "case_id": "case_002", 
+      "title": "Palsgraf v. Long Island Railroad Co.",
+      "court": "New York Court of Appeals",
+      "year": 1928,
+      "domain": "tort",
+      "facts": [
+        "Railroad employee helped passenger board moving train",
+        "Passenger dropped package containing fireworks",
+        "Explosion caused scales to fall and injure plaintiff"
+      ],
+      "legal_issues": [
+        "Duty of care",
+        "Proximate cause", 
+        "Foreseeability in negligence"
+      ],
+      "holding": "Negligence requires duty to the specific plaintiff, not just duty in general",
+      "reasoning": "The risk reasonably to be perceived defines the duty to be obeyed",
+      "citation": "248 N.Y. 339, 162 N.E. 99 (1928)",
+      "keywords": [
+        "negligence", "duty", "proximate cause", "foreseeability", "tort"
+      ]
+    },
+    {
+      "case_id": "case_003",
+      "title": "Miranda v. Arizona", 
+      "court": "Supreme Court of the United States",
+      "year": 1966,
+      "domain": "criminal",
+      "facts": [
+        "Defendant arrested and interrogated without counsel",
+        "Confession obtained during custodial interrogation",
+        "No warning given about right to remain silent"
+      ],
+      "legal_issues": [
+        "Fifth Amendment rights",
+        "Self-incrimination",
+        "Custodial interrogation"
+      ],
+      "holding": "Suspects must be informed of rights before custodial interrogation",
+      "reasoning": "Fifth Amendment privilege against self-incrimination requires warnings to protect against coercive atmosphere",
+      "citation": "384 U.S. 436 (1966)",
+      "keywords": [
+        "criminal", "miranda", "confession", "rights", "interrogation"
+      ]
+    },
+    {
+      "case_id": "case_004",
+      "title": "Brown v. Board of Education",
+      "court": "Supreme Court of the United States", 
+      "year": 1954,
+      "domain": "civil",
+      "facts": [
+        "African American children denied admission to public schools",
+        "Segregation based on race in public education",
+        "Separate but equal doctrine challenged"
+      ],
+      "legal_issues": [
+        "Equal protection",
+        "Segregation in education",
+        "Fourteenth Amendment"
+      ],
+      "holding": "Separate educational facilities are inherently unequal",
+      "reasoning": "Segregation in public education violates Equal Protection Clause of Fourteenth Amendment",
+      "citation": "347 U.S. 483 (1954)",
+      "keywords": [
+        "constitutional", "equal protection", "segregation", "education", "civil rights"
+      ]
+    },
+    {
+      "case_id": "case_005",
+      "title": "Griggs v. Duke Power Co.",
+      "court": "Supreme Court of the United States",
+      "year": 1971, 
+      "domain": "employment",
+      "facts": [
+        "Employer required high school diploma for certain positions",
+        "Requirement disproportionately affected African American employees",
+        "No evidence requirement related to job performance"
+      ],
+      "legal_issues": [
+        "Employment discrimination",
+        "Disparate impact",
+        "Title VII"
+      ],
+      "holding": "Employment practices that have disparate impact on protected groups violate Title VII",
+      "reasoning": "Title VII prohibits not only overt discrimination but also practices that are fair in form but discriminatory in operation",
+      "citation": "401 U.S. 424 (1971)",
+      "keywords": [
+        "employment", "discrimination", "disparate impact", "title vii", "civil rights"
+      ]
+    },
+    {
+      "case_id": "case_006",
+      "title": "Kelo v. City of New London",
+      "court": "Supreme Court of the United States",
+      "year": 2005,
+      "domain": "property",
+      "facts": [
+        "City condemned private property for economic development",
+        "Property to be transferred to private developers",
+        "Owners challenged taking under Fifth Amendment"
+      ],
+      "legal_issues": [
+        "Eminent domain",
+        "Public use requirement", 
+        "Economic development takings"
+      ],
+      "holding": "Economic development constitutes valid public use for eminent domain",
+      "reasoning": "Public use requirement is satisfied when taking serves a public purpose, even if property transferred to private parties",
+      "citation": "545 U.S. 469 (2005)",
+      "keywords": [
+        "property", "eminent domain", "public use", "takings", "economic development"
+      ]
+    },
+    {
+      "case_id": "case_007",
+      "title": "Lucy v. Zehmer",
+      "court": "Supreme Court of Virginia",
+      "year": 1954,
+      "domain": "contract",
+      "facts": [
+        "Defendant allegedly jokingly agreed to sell farm for $50,000",
+        "Agreement written on restaurant receipt",
+        "Defendant claimed it was not serious offer"
+      ],
+      "legal_issues": [
+        "Objective theory of contracts",
+        "Mutual assent",
+        "Intent to be bound"
+      ],
+      "holding": "Contract is formed based on objective manifestation of intent, not subjective hidden intent",
+      "reasoning": "Court looks to outward expressions and reasonable person standard, not secret intentions",
+      "citation": "196 Va. 493, 84 S.E.2d 516 (1954)",
+      "keywords": [
+        "contract", "formation", "intent", "objective theory", "mutual assent"
+      ]
+    },
+    {
+      "case_id": "case_008",
+      "title": "Rylands v. Fletcher",
+      "court": "House of Lords",
+      "year": 1868,
+      "domain": "tort",
+      "facts": [
+        "Defendant built water reservoir on his land",
+        "Water escaped through old mine shafts",
+        "Flooding damaged plaintiff's coal mine"
+      ],
+      "legal_issues": [
+        "Strict liability",
+        "Non-natural use of land",
+        "Dangerous activities"
+      ],
+      "holding": "Person who brings dangerous thing onto land is strictly liable if it escapes and causes damage",
+      "reasoning": "Those who engage in abnormally dangerous activities bear strict liability for resulting harm",
+      "citation": "L.R. 3 H.L. 330 (1868)",
+      "keywords": [
+        "tort", "strict liability", "abnormally dangerous", "water", "property damage"
+      ]
+    },
+    {
+      "case_id": "case_009",
+      "title": "Gideon v. Wainwright",
+      "court": "Supreme Court of the United States",
+      "year": 1963,
+      "domain": "criminal",
+      "facts": [
+        "Defendant charged with felony in Florida",
+        "Court denied request for appointed counsel",
+        "Defendant represented himself and was convicted"
+      ],
+      "legal_issues": [
+        "Sixth Amendment right to counsel",
+        "Due process",
+        "Indigent defendants"
+      ],
+      "holding": "States must provide counsel to indigent defendants in criminal cases",
+      "reasoning": "Right to counsel is fundamental and essential to fair trial under Sixth and Fourteenth Amendments",
+      "citation": "372 U.S. 335 (1963)",
+      "keywords": [
+        "criminal", "right to counsel", "sixth amendment", "indigent", "due process"
+      ]
+    },
+    {
+      "case_id": "case_010",
+      "title": "McDonnell Douglas Corp. v. Green",
+      "court": "Supreme Court of the United States",
+      "year": 1973,
+      "domain": "employment",
+      "facts": [
+        "African American employee laid off by company",
+        "Employee participated in civil rights protests",
+        "Company refused to rehire after protests",
+        "Employee filed discrimination complaint"
+      ],
+      "legal_issues": [
+        "Employment discrimination",
+        "Burden of proof",
+        "Prima facie case"
+      ],
+      "holding": "Established burden-shifting framework for employment discrimination cases",
+      "reasoning": "Plaintiff must establish prima facie case, then burden shifts to employer to articulate legitimate reason",
+      "citation": "411 U.S. 792 (1973)",
+      "keywords": [
+        "employment", "discrimination", "Title VII", "burden shifting", "prima facie"
+      ]
+    },
+    {
+      "case_id": "case_011",
+      "title": "Javins v. First National Realty Corp.",
+      "court": "United States Court of Appeals, D.C. Circuit",
+      "year": 1970,
+      "domain": "property",
+      "facts": [
+        "Tenants withheld rent due to housing code violations",
+        "Landlord sued for eviction for nonpayment",
+        "Tenants raised habitability defenses"
+      ],
+      "legal_issues": [
+        "Implied warranty of habitability",
+        "Housing codes",
+        "Tenant defenses"
+      ],
+      "holding": "Implied warranty of habitability exists in residential leases",
+      "reasoning": "Modern urban tenants bargain for habitable living space, not just land",
+      "citation": "428 F.2d 1071 (D.C. Cir. 1970)",
+      "keywords": [
+        "property", "landlord tenant", "habitability", "warranty", "housing code"
+      ]
+    },
+    {
+      "case_id": "case_012",
+      "title": "Troxel v. Granville",
+      "court": "Supreme Court of the United States",
+      "year": 2000,
+      "domain": "family",
+      "facts": [
+        "Grandparents sought visitation rights",
+        "Mother objected to visitation",
+        "State statute allowed any person to petition for visitation"
+      ],
+      "legal_issues": [
+        "Parental rights",
+        "Grandparent visitation",
+        "Due process"
+      ],
+      "holding": "Parents have fundamental right to make decisions about their children",
+      "reasoning": "Due process protects fundamental right of parents to rear their children without undue state interference",
+      "citation": "530 U.S. 57 (2000)",
+      "keywords": [
+        "family", "parental rights", "custody", "visitation", "due process"
+      ]
+    },
+    {
+      "case_id": "case_013",
+      "title": "Williams v. Walker-Thomas Furniture Co.",
+      "court": "United States Court of Appeals, D.C. Circuit",
+      "year": 1965,
+      "domain": "contract",
+      "facts": [
+        "Poor customer bought furniture on installment plan",
+        "Contract had cross-collateralization clause for all purchases",
+        "Customer defaulted and company sought to repossess all items"
+      ],
+      "legal_issues": [
+        "Unconscionability",
+        "Adhesion contracts",
+        "Unequal bargaining power"
+      ],
+      "holding": "Courts may refuse to enforce unconscionable contracts",
+      "reasoning": "Gross inequality of bargaining power plus overly harsh terms may render contract unconscionable",
+      "citation": "350 F.2d 445 (D.C. Cir. 1965)",
+      "keywords": [
+        "contract", "unconscionability", "consumer", "adhesion", "inequality"
+      ]
+    },
+    {
+      "case_id": "case_014",
+      "title": "Liebeck v. McDonald's Restaurants",
+      "court": "New Mexico District Court",
+      "year": 1994,
+      "domain": "tort",
+      "facts": [
+        "Customer suffered third-degree burns from hot coffee",
+        "Coffee was served at 180-190 degrees",
+        "McDonald's had 700 previous burn complaints",
+        "Company refused to lower temperature or warn customers"
+      ],
+      "legal_issues": [
+        "Products liability",
+        "Negligence",
+        "Punitive damages",
+        "Failure to warn"
+      ],
+      "holding": "Jury awarded compensatory and punitive damages for unreasonably dangerous product",
+      "reasoning": "Company knew of danger, previous injuries, but failed to warn or correct dangerous condition",
+      "citation": "1995 WL 360309 (N.M. Dist. Ct. 1994)",
+      "keywords": [
+        "tort", "products liability", "negligence", "hot coffee", "punitive damages"
+      ]
+    },
+    {
+      "case_id": "case_015",
+      "title": "Tennessee v. Garner",
+      "court": "Supreme Court of the United States",
+      "year": 1985,
+      "domain": "criminal",
+      "facts": [
+        "Police shot fleeing burglary suspect",
+        "Suspect was unarmed and not dangerous",
+        "Officer used deadly force to prevent escape"
+      ],
+      "legal_issues": [
+        "Fourth Amendment",
+        "Use of deadly force",
+        "Fleeing felon rule"
+      ],
+      "holding": "Deadly force may not be used against unarmed, non-dangerous fleeing suspect",
+      "reasoning": "Fourth Amendment prohibits unreasonable seizures; deadly force must be necessary to prevent escape and suspect must pose significant threat",
+      "citation": "471 U.S. 1 (1985)",
+      "keywords": [
+        "criminal", "fourth amendment", "deadly force", "police", "fleeing suspect"
+      ]
+    },
+    {
+      "case_id": "case_016",
+      "title": "Meritor Savings Bank v. Vinson",
+      "court": "Supreme Court of the United States",
+      "year": 1986,
+      "domain": "employment",
+      "facts": [
+        "Female employee subjected to sexual harassment by supervisor",
+        "Harassment included unwanted sexual advances and abuse",
+        "Employee feared losing job if she refused"
+      ],
+      "legal_issues": [
+        "Sexual harassment",
+        "Hostile work environment",
+        "Title VII",
+        "Employer liability"
+      ],
+      "holding": "Hostile work environment sexual harassment is actionable under Title VII",
+      "reasoning": "Title VII prohibits discrimination with respect to terms and conditions of employment, including hostile environment",
+      "citation": "477 U.S. 57 (1986)",
+      "keywords": [
+        "employment", "sexual harassment", "hostile environment", "Title VII", "discrimination"
+      ]
+    },
+    {
+      "case_id": "case_017",
+      "title": "Penn Central Transportation Co. v. New York City",
+      "court": "Supreme Court of the United States",
+      "year": 1978,
+      "domain": "property",
+      "facts": [
+        "NYC landmarks law prevented Penn Central from building on Grand Central Terminal",
+        "Company claimed regulation was a taking",
+        "Regulation preserved historic landmark"
+      ],
+      "legal_issues": [
+        "Regulatory taking",
+        "Fifth Amendment",
+        "Historic preservation",
+        "Property rights"
+      ],
+      "holding": "Landmarks preservation law did not constitute a taking requiring compensation",
+      "reasoning": "Regulation that substantially advances legitimate state interests and doesn't deny economically viable use is not a taking",
+      "citation": "438 U.S. 104 (1978)",
+      "keywords": [
+        "property", "takings", "regulation", "landmarks", "historic preservation"
+      ]
+    },
+    {
+      "case_id": "case_018",
+      "title": "Painter v. Bannister",
+      "court": "Supreme Court of Iowa",
+      "year": 1966,
+      "domain": "family",
+      "facts": [
+        "Father sought custody after mother's death",
+        "Child had been living with maternal grandparents",
+        "Father was Bohemian artist, grandparents conventional",
+        "Child was well-adjusted with grandparents"
+      ],
+      "legal_issues": [
+        "Child custody",
+        "Best interests standard",
+        "Parental rights vs child welfare",
+        "Stability"
+      ],
+      "holding": "Custody awarded to grandparents based on child's best interests despite father's parental rights",
+      "reasoning": "Child's best interests and established stability outweigh parental preference",
+      "citation": "258 Iowa 1390, 140 N.W.2d 152 (1966)",
+      "keywords": [
+        "family", "custody", "best interests", "grandparents", "stability"
+      ]
+    },
+    {
+      "case_id": "case_019",
+      "title": "Batson v. Kentucky",
+      "court": "Supreme Court of the United States",
+      "year": 1986,
+      "domain": "criminal",
+      "facts": [
+        "Prosecutor used peremptory challenges to exclude all black jurors",
+        "Defendant was black",
+        "All-white jury convicted defendant"
+      ],
+      "legal_issues": [
+        "Jury selection",
+        "Equal protection",
+        "Peremptory challenges",
+        "Racial discrimination"
+      ],
+      "holding": "Using peremptory challenges to exclude jurors based on race violates Equal Protection Clause",
+      "reasoning": "Racial discrimination in jury selection undermines public confidence and denies equal protection",
+      "citation": "476 U.S. 79 (1986)",
+      "keywords": [
+        "criminal", "jury", "equal protection", "race", "peremptory challenge"
+      ]
+    },
+    {
+      "case_id": "case_020",
+      "title": "ProCD, Inc. v. Zeidenberg",
+      "court": "United States Court of Appeals, Seventh Circuit",
+      "year": 1996,
+      "domain": "contract",
+      "facts": [
+        "Software had license terms inside package",
+        "Buyer purchased software and violated license terms",
+        "Terms not visible before purchase"
+      ],
+      "legal_issues": [
+        "Shrinkwrap licenses",
+        "Contract formation",
+        "Notice",
+        "Acceptance"
+      ],
+      "holding": "Shrinkwrap licenses can be enforceable contracts if buyer has opportunity to read and reject terms",
+      "reasoning": "Notice of terms and opportunity to reject after review satisfies contract formation requirements",
+      "citation": "86 F.3d 1447 (7th Cir. 1996)",
+      "keywords": [
+        "contract", "software", "license", "shrinkwrap", "acceptance"
+      ]
+    }
+  ]
+}

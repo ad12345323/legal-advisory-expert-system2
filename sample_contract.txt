@@ -1,0 +1,38 @@
+EMPLOYMENT AGREEMENT
+
+This Employment Agreement ("Agreement") is made and entered into on January 15, 2024, between ABC Corporation, a Delaware corporation ("Company"), and John Smith ("Employee").
+
+WHEREAS, Company desires to employ Employee, and Employee desires to be employed by Company, subject to the terms and conditions set forth herein;
+
+NOW, THEREFORE, in consideration of the mutual covenants contained herein, the parties agree as follows:
+
+1. EMPLOYMENT
+Company hereby employs Employee as Software Engineer, and Employee hereby accepts such employment, subject to the terms and conditions of this Agreement.
+
+2. TERM
+This Agreement shall commence on February 1, 2024, and shall continue until terminated in accordance with the provisions hereof. This is an at-will employment relationship.
+
+3. COMPENSATION
+Employee shall receive an annual salary of $85,000, payable in accordance with Company's standard payroll practices. Employee shall also be eligible for performance bonuses as determined by Company in its sole discretion.
+
+4. DUTIES AND RESPONSIBILITIES
+Employee shall perform such duties and responsibilities as may be assigned by Company's management team. Employee agrees to devote full time and attention to the business of Company.
+
+5. CONFIDENTIALITY
+Employee acknowledges that during employment, Employee may have access to confidential and proprietary information of Company. Employee agrees to maintain the confidentiality of such information during and after employment.
+
+6. NON-COMPETE
+For a period of twelve (12) months following termination of employment, Employee agrees not to engage in any business that competes with Company within the state of California.
+
+7. TERMINATION
+This Agreement may be terminated by either party with or without cause upon thirty (30) days written notice.
+
+8. GOVERNING LAW
+This Agreement shall be governed by the laws of the State of California.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.
+
+ABC Corporation                    John Smith
+
+By: _____________________         _____________________
+    Jane Doe, CEO                     Employee

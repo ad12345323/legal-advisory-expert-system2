@@ -1,0 +1,60 @@
+MOTION FOR SUMMARY JUDGMENT
+
+Case No.: 2024-CV-5678
+
+UNITED STATES DISTRICT COURT
+NORTHERN DISTRICT OF CALIFORNIA
+
+TECHCORP INDUSTRIES, INC.,
+                                    Plaintiff,
+v.                                  MOTION FOR SUMMARY JUDGMENT
+
+INNOVATE SOLUTIONS LLC,
+                                    Defendant.
+
+TO THE HONORABLE COURT:
+
+Defendant Innovate Solutions LLC ("Defendant") respectfully moves this Court for summary judgment pursuant to Federal Rule of Civil Procedure 56 on the grounds that there are no genuine issues of material fact and Defendant is entitled to judgment as a matter of law.
+
+I. STATEMENT OF FACTS
+
+1. On January 15, 2023, Plaintiff TechCorp Industries, Inc. and Defendant entered into a Software Development Agreement ("Agreement").
+
+2. The Agreement required Defendant to deliver custom software by December 31, 2023.
+
+3. Defendant timely delivered the software on December 29, 2023, two days before the deadline.
+
+4. Plaintiff accepted delivery of the software and made full payment of $150,000 on January 5, 2024.
+
+5. Three months after delivery, Plaintiff claims the software contained defects and seeks damages for breach of contract.
+
+6. The Agreement contains a warranty provision limiting warranty claims to 30 days after delivery.
+
+II. LEGAL STANDARD
+
+Summary judgment is appropriate when there is no genuine dispute as to any material fact and the movant is entitled to judgment as a matter of law. Fed. R. Civ. P. 56(a).
+
+III. ARGUMENT
+
+A. Plaintiff's Claims Are Barred by the Contract's Warranty Provision
+
+The Agreement clearly states that all warranty claims must be brought within 30 days of delivery. Plaintiff accepted the software on December 29, 2023, making any warranty claims time-barred after January 29, 2024.
+
+B. Defendant Performed All Contractual Obligations
+
+The undisputed facts establish that Defendant:
+1. Delivered the software before the contractual deadline
+2. Met all specifications outlined in the Agreement
+3. Received full payment without objection from Plaintiff
+
+IV. CONCLUSION
+
+For the foregoing reasons, Defendant respectfully requests this Court grant summary judgment in favor of Defendant and against Plaintiff on all claims.
+
+Dated: June 15, 2024
+
+                                    _________________________
+                                    Rebecca Martinez, Esq.
+                                    State Bar No. 987654
+                                    Attorney for Defendant
+                                    Martinez & Associates LLP
